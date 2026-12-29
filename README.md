@@ -69,7 +69,7 @@ It runs on a normal laptop in about a minute.
 Group project for CSE422 (Artificial Intelligence) at BRAC University:
 
 - [Paromita Paul Katha](https://github.com/Paromita44)
-- Teammate er full name
+
 
 ## Dataset citation
 
